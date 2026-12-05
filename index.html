@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CraftNest handmade products store">
+<title>CraftNest | Handmade with Heart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="#"><span>✿</span> CraftNest</a>
+<nav><a href="#home">Home</a><a href="#shop">Shop</a><a href="#story">Our Story</a><a href="#contact">Contact</a></nav>
+<div class="actions"><button id="themeToggle" class="plain" aria-label="Toggle theme">☼</button><button id="openCart" class="bag">Bag <b id="cartCount">0</b></button></div>
+</header>
+<main>
+<section class="hero" id="home"><div><p class="eyebrow">MADE SLOWLY · LOVED FOREVER</p><h1>Little things,<br><em>made with heart.</em></h1><p class="intro">Discover thoughtful handmade pieces that bring warmth, colour and character to everyday life.</p><a class="primary" href="#shop">Explore the collection ↗</a><p class="note">✳ Small batches. Big love. Always handmade.</p></div>
+<div class="hero-art"><div class="hero-photo"></div><div class="stamp">HANDMADE<br>WITH LOVE<br>♡</div><div class="photo-note">Objects with a story to tell.</div></div></section>
+<div class="promise"><span>✿ Thoughtfully handmade</span><span>♡ Made by independent artists</span><span>♧ Packed with care</span></div>
+<section class="shop section" id="shop"><div class="heading"><div><p class="eyebrow">THE GOOD STUFF</p><h2>Find your kind of <em>craft.</em></h2></div><p>One-of-a-kind details, made to make your space feel like you.</p></div>
+<div class="controls"><div id="categoryTabs" class="tabs"><button class="active" data-category="All">All pieces</button><button data-category="Jewellery">Jewellery</button><button data-category="Home Decor">Home decor</button><button data-category="Art & Gifts">Art & gifts</button></div><label class="search">⌕ <input id="searchInput" type="search" placeholder="Search handmade pieces..."></label></div>
+<div id="productGrid" class="products"></div></section>
+<section class="story" id="story"><div class="story-photo"></div><div><p class="eyebrow">A LITTLE ABOUT US</p><h2>Made by hands.<br><em>Meant for hearts.</em></h2><p>CraftNest celebrates the beauty of making things by hand. We bring together creative makers and curious customers who believe that the best things carry a little bit of the person who made them.</p><a class="text-link" href="#contact">Get to know us →</a></div></section>
+<section class="newsletter"><p class="eyebrow">NOTES FROM THE NEST</p><h2>A little inspiration, <em>delivered.</em></h2><p>Get new collections, maker stories and thoughtful gift ideas in your inbox.</p><form id="newsletterForm"><input id="newsletterEmail" type="email" placeholder="Your email address" required><button class="primary">Join the list ↗</button></form><small id="newsletterMessage"></small></section>
+</main>
+<footer id="contact"><div><a class="brand" href="#"><span>✿</span> CraftNest</a><p>Handmade finds for thoughtful living.</p></div><div><strong>Explore</strong><a href="#shop">Shop all</a><a href="#story">Our story</a></div><div><strong>Say hello</strong><a href="mailto:hello@craftnest.example">hello@craftnest.example</a><span>Instagram · Pinterest</span></div><div class="copyright">© 2026 CraftNest. Made with care.</div></footer>
+<div class="overlay" id="cartOverlay"></div><aside class="drawer" id="cartDrawer"><div class="drawer-head"><h2>Your bag</h2><button id="closeCart" class="plain">✕</button></div><div id="cartItems" class="cart-items"></div><div class="total"><span>Subtotal</span><b id="cartTotal">₹0</b></div><button id="checkoutButton" class="primary checkout">Continue to checkout ↗</button><small class="demo">Demo checkout only — no payment is collected.</small></aside>
+<div class="toast" id="toast"></div><script src="script.js"></script>
+</body></html>
